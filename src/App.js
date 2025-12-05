@@ -10,15 +10,9 @@ function App() {
   return (
     <div className="App" style={{ display: 'flex', height: '100vh' }}>
       {/* Left: Your racing visualizer */}
-      <div style={{ flex: 1, overflow: 'auto' }}>
+      <div style={{ flex: 2, overflow: 'auto' }}>
         <RacingLineVisualizer />
-        {/* <iframe
-            src="https://racingline.netlify.app/"
-            width="100%"
-            height="100%"
-            title="Racing Line App"
-            style={{ border: 'none', display: 'block' }}
-          /> */}
+        
       </div>
 
       {/* Right sidebar: Reddit + Netlify iframe */}
