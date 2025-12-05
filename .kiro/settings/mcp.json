@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "devvit-mcp": {
+      "command": "/Users/franciscosilva/.nvm/versions/node/v20.19.5/bin/npx",
+      "args": [
+        "-y",
+        "@devvit/mcp"
+      ],     
+      "env": {
+        "PATH": "/Users/franciscosilva/.nvm/versions/node/v20.19.5/bin:${PATH}"
+      } 
+    }
+  }
+}
+
